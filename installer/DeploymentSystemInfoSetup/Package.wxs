@@ -1,0 +1,17 @@
+﻿<Wix xmlns="http://wixtoolset.org/schemas/v4/wxs">
+
+	<Package
+		Id="NishchayDeepSinghVirk.DeploymentSystemInfoSetup"
+		Name="DeploymentSystemInfoSetup"
+		Manufacturer="Nishchay Deep Singh Virk"
+		Version="1.0.1">
+
+		<MajorUpgrade DowngradeErrorMessage="!(loc.DowngradeError)" />
+
+		<Feature Id="Main">
+			<ComponentGroupRef Id="ExampleComponents" />
+		</Feature>
+
+	</Package>
+
+</Wix>
